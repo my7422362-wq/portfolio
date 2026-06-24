@@ -1,0 +1,97 @@
+@import 'tailwindcss';
+
+:root {
+  --color-bg: #f7f4ef;
+  --color-text: #17121f;
+  --color-muted: rgba(54, 45, 70, 0.72);
+  --color-soft: rgba(54, 45, 70, 0.58);
+  --color-faint: rgba(54, 45, 70, 0.42);
+  --color-panel: rgba(255, 255, 255, 0.72);
+  --color-panel-hover: rgba(255, 255, 255, 0.9);
+  --color-surface: rgba(255, 250, 244, 0.86);
+  --color-border: rgba(37, 29, 48, 0.12);
+  --color-shadow: rgba(79, 53, 80, 0.14);
+  --color-accent-a: #ff6fae;
+  --color-accent-b: #ff9d63;
+  --color-accent-c: #ffcfab;
+  --color-button-text: #160714;
+
+  color: var(--color-text);
+  background: var(--color-bg);
+  font-family:
+    Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI',
+    sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+:root[data-theme='dark'] {
+  --color-bg: #050816;
+  --color-text: #f7f3ff;
+  --color-muted: rgba(199, 196, 216, 0.76);
+  --color-soft: rgba(255, 255, 255, 0.62);
+  --color-faint: rgba(255, 255, 255, 0.42);
+  --color-panel: rgba(255, 255, 255, 0.055);
+  --color-panel-hover: rgba(255, 255, 255, 0.09);
+  --color-surface: rgba(8, 11, 29, 0.78);
+  --color-border: rgba(255, 255, 255, 0.12);
+  --color-shadow: rgba(0, 0, 0, 0.42);
+  --color-button-text: #140612;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  background: var(--color-bg);
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  overflow-x: hidden;
+  background: var(--color-bg);
+  transition:
+    background-color 420ms ease,
+    color 420ms ease;
+}
+
+body,
+section,
+footer,
+main,
+input,
+textarea,
+button,
+a {
+  transition:
+    background-color 420ms ease,
+    border-color 420ms ease,
+    color 420ms ease,
+    box-shadow 420ms ease,
+    opacity 420ms ease;
+}
+
+button,
+a {
+  font: inherit;
+}
+
+button {
+  border: 0;
+  cursor: pointer;
+}
+
+img {
+  display: block;
+}
+
+::selection {
+  color: #160714;
+  background: var(--color-accent-c);
+}
