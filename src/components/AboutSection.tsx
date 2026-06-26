@@ -1,7 +1,7 @@
 ﻿import { motion } from 'framer-motion'
 import GradientButton from './GradientButton'
 
-const skills = ['Photoshop', 'Ps', 'Pr', 'Figma', 'Ae', 'Id']
+const skills = ['Video Editing', 'Motion Graphics', 'Color Grading', 'Sound Design', 'Adobe Premiere Pro', 'CapCut']
 
 const fadeUp = {
   hidden: { opacity: 0, y: 28 },
@@ -48,17 +48,14 @@ function AboutSection() {
             About Me
           </p>
           <h2 className="max-w-3xl text-[clamp(2.8rem,6vw,5.8rem)] font-black leading-[0.94] tracking-normal">
-            I craft brands with a{' '}
+            Crafting Stories{' '}
             <span className="bg-gradient-to-r from-[#ff73b5] to-[#ffb268] bg-clip-text text-transparent">
-              distinct
+              Through
             </span>{' '}
-            refined visual identity.
+            Video
           </h2>
           <p className="mt-8 max-w-2xl text-lg leading-8 text-[var(--color-muted)]">
-            I am a Graphic Designer passionate about branding, visual identity,
-            and digital design. I combine creativity with attention to detail to
-            craft designs that are not only visually appealing but also purposeful
-            and impactful.
+           I'm a passionate Video Editor focused on creating high-quality, engaging videos that connect with audiences. From editing and color grading to motion graphics, I combine creativity and attention to detail to deliver content that stands out.
           </p>
 
           <div className="mt-10 grid grid-cols-2 gap-3 sm:grid-cols-3">

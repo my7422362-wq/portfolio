@@ -40,17 +40,15 @@ function HeroSection() {
           </p>
           <h1 className="text-[clamp(4.6rem,11vw,9.4rem)] font-black leading-[0.82] tracking-normal">
             <span className="block bg-gradient-to-r from-[#ff5fa2] to-[#ffb36b] bg-clip-text text-transparent">
-              Graphic
+              Video 
             </span>
             <span className="block bg-gradient-to-r from-[#ff5fa2] to-[#ffb36b] bg-clip-text text-transparent">
-              Designer
+              Editor
             </span>
 
           </h1>
           <p className="mt-8 max-w-xl text-lg leading-8 text-[var(--color-muted)]">
-            A creative Graphic Designer specializing in visual identity,
-             branding, and digital experiences. I craft clean,
-              impactful designs that tell stories and connect with people.
+           Professional Video Editor specializing in storytelling, smooth transitions, color grading, and motion graphics.
           </p>
           <div className="mt-10 flex flex-wrap justify-center gap-4">
             <a href="#works" className="inline-block">

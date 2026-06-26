@@ -164,11 +164,11 @@ function SkillsSection() {
             My Skills
           </p>
           <h2 className="text-[clamp(2.8rem,6vw,5.8rem)] font-black leading-[0.94] tracking-normal">
-            Tools I use to build{' '}
+            Skills {' '}
             <span className="bg-gradient-to-r from-[#ff73b5] to-[#ffb268] bg-clip-text text-transparent">
-              polished
+              & 
             </span>{' '}
-            visual systems.
+            Expertise
           </h2>
           <p className="mx-auto mt-7 max-w-2xl text-lg leading-8 text-[var(--color-muted)]">
             A focused creative toolkit for identity design, digital campaigns,

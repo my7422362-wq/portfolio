@@ -109,16 +109,15 @@ function ProjectsSection() {
               Selected Works
             </p>
             <h2 className="max-w-4xl text-[clamp(2.8rem,6vw,5.8rem)] font-black leading-[0.94] tracking-normal">
-              Projects shaped with{' '}
+              Featured {' '}
               <span className="bg-gradient-to-r from-[#ff73b5] to-[#ffb268] bg-clip-text text-transparent">
-                clarity
+                Work
               </span>{' '}
-              and visual impact.
+             
             </h2>
           </div>
           <p className="max-w-md text-lg leading-8 text-[var(--color-muted)]">
-            A curated mix of identity, campaign, packaging, and digital design work
-            crafted for premium, expressive brand experiences.
+            Discover a selection of my best video editing projects, crafted to deliver engaging visuals, compelling storytelling, and professional-quality results.
           </p>
         </motion.div>
 
