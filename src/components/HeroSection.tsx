@@ -55,12 +55,12 @@ function HeroSection() {
               <GradientButton>View My Work</GradientButton>
             </a>
             <a
-              href="https://drive.google.com/drive/folders/1fJ6_7Q8gM1ZPX1cNOTewBxMXWSMY39rn?usp=drive_link"
+              href="/cv.pdf"
               className="inline-block"
               target="_blank"
               rel="noopener noreferrer"
             >
-              <GradientButton variant="secondary">View Drive</GradientButton>
+              <GradientButton variant="secondary">View CV</GradientButton>
             </a>
           </div>
 

@@ -21,6 +21,13 @@ const socialLinks = [
     name: 'Portfolio Drive',
     url: 'https://drive.google.com/drive/folders/1fJ6_7Q8gM1ZPX1cNOTewBxMXWSMY39rn?usp=drive_link',
   },
+
+
+{
+  name: 'LinkedIn',
+  url: 'https://www.linkedin.com/in/nada-hashem-596395420/',
+},
+
 ]
 
 const fadeUp = {

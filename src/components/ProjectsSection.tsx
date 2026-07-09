@@ -2,9 +2,8 @@
 
 type Project = {
   title: string
-  description: string
-  tools: string[]
-  image: string
+  video: string
+  driveUrl: string
 }
 
 const fadeUp = {
@@ -12,83 +11,46 @@ const fadeUp = {
   visible: { opacity: 1, y: 0 },
 }
 
-function createProjectImage(
-  title: string,
-  accent: string,
-  accentSoft: string,
-  background: string,
-) {
-  const svg = `
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 680">
-      <defs>
-        <linearGradient id="g" x1="0" x2="1" y1="0" y2="1">
-          <stop offset="0" stop-color="${accent}"/>
-          <stop offset="1" stop-color="${accentSoft}"/>
-        </linearGradient>
-        <filter id="blur" x="-50%" y="-50%" width="200%" height="200%">
-          <feGaussianBlur stdDeviation="38"/>
-        </filter>
-      </defs>
-      <rect width="900" height="680" fill="${background}"/>
-      <circle cx="720" cy="110" r="190" fill="${accent}" opacity="0.18" filter="url(#blur)"/>
-      <circle cx="130" cy="590" r="210" fill="${accentSoft}" opacity="0.16" filter="url(#blur)"/>
-      <rect x="86" y="76" width="728" height="528" rx="58" fill="rgba(255,255,255,0.07)" stroke="rgba(255,255,255,0.16)"/>
-      <rect x="132" y="126" width="270" height="350" rx="34" fill="url(#g)" opacity="0.96"/>
-      <rect x="440" y="126" width="328" height="74" rx="24" fill="rgba(255,255,255,0.18)"/>
-      <rect x="440" y="230" width="245" height="28" rx="14" fill="rgba(255,255,255,0.14)"/>
-      <rect x="440" y="282" width="292" height="28" rx="14" fill="rgba(255,255,255,0.1)"/>
-      <rect x="440" y="386" width="118" height="118" rx="32" fill="rgba(255,255,255,0.12)"/>
-      <rect x="586" y="386" width="118" height="118" rx="32" fill="rgba(255,255,255,0.09)"/>
-      <path d="M132 486 C240 410 305 585 402 462 L402 548 L132 548 Z" fill="rgba(5,8,22,0.24)"/>
-      <text x="132" y="562" fill="rgba(255,255,255,0.82)" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="800">${title}</text>
-    </svg>
-  `
-
-  return `data:image/svg+xml;utf8,${encodeURIComponent(svg)}`
-}
-
 const projects: Project[] = [
   {
-    title: 'Lunara Identity',
-    description: 'A cinematic brand system for a boutique beauty studio.',
-    tools: ['Photoshop', 'Illustrator', 'Figma'],
-    image: createProjectImage('Lunara', '#ff6fae', '#ff9d63', '#080a1a'),
+    title: 'AI Commercial Ads',
+    video: '/v1.mp4',
+    driveUrl: 'https://drive.google.com/drive/folders/1nqJcjswO0NNvFeMhQDp5kpZtCNg_aljj?usp=sharing',
   },
   {
-    title: 'Muse Campaign',
-    description: 'Editorial social campaign with bold typography and warm art direction.',
-    tools: ['Photoshop', 'InDesign', 'Lightroom'],
-    image: createProjectImage('Muse', '#ff8aa0', '#ffd0ac', '#070817'),
+    title: 'Color Grading',
+    video: '/v2.mp4',
+    driveUrl: 'https://drive.google.com/drive/folders/1TYd7ZdiGB3rzoQpOmdlQIyXOHhG3dMrJ?usp=sharing',
   },
   {
-    title: 'Velvet Packaging',
-    description: 'Premium packaging concept built around contrast, depth, and restraint.',
-    tools: ['Illustrator', 'Photoshop', 'Figma'],
-    image: createProjectImage('Velvet', '#e95dd1', '#ffb268', '#090b20'),
+    title: 'Corporate Videos',
+    video: '/v3.mp4',
+    driveUrl: 'https://drive.google.com/drive/folders/1c5rbM247J4STobluNGL-EAKwh7zIMyat?usp=sharing',
   },
   {
-    title: 'Noir Studio',
-    description: 'Minimal portfolio direction for a contemporary creative studio.',
-    tools: ['Figma', 'Photoshop', 'After Effects'],
-    image: createProjectImage('Noir', '#ff73b5', '#8d7cff', '#050816'),
+    title: 'Fitness & Events',
+    video: '/v4.mp4',
+    driveUrl: 'https://drive.google.com/drive/folders/1bePt97SNesaJth8jFKBufPLU75Pb0e2Z?usp=sharing',
   },
   {
-    title: 'Aurora Posters',
-    description: 'A poster series using layered gradients, motion rhythm, and scale.',
-    tools: ['Photoshop', 'Illustrator', 'After Effects'],
-    image: createProjectImage('Aurora', '#ff9d63', '#ff6fae', '#080a18'),
+    title: 'Medical',
+    video: '/v5.mp4',
+    driveUrl: 'https://drive.google.com/drive/folders/14sqsL5UFUgDGqhBmE5hCmHG71RbrDuM4?usp=sharing',
   },
-  {
-    title: 'Maison Socials',
-    description: 'Refined templates and content system for a luxury lifestyle brand.',
-    tools: ['Figma', 'Photoshop', 'InDesign'],
-    image: createProjectImage('Maison', '#ffd0ac', '#ff73b5', '#06091c'),
+
+{
+    title: 'Real State',
+    video: '/v7.mp4',
+    driveUrl: 'https://drive.google.com/drive/folders/1SSd1OSNkPf7vxNxVgG03aFXRO8nRKL8_?usp=sharing',
   },
+
+
+  
 ]
 
 function ProjectsSection() {
   return (
-<section
+    <section
       id="works"
       className="relative overflow-hidden bg-[var(--color-bg)] px-5 py-24 text-[var(--color-text)] sm:px-8 lg:px-10 lg:py-32"
     >
@@ -105,15 +67,10 @@ function ProjectsSection() {
           className="mb-12 flex flex-col justify-between gap-6 lg:mb-16 lg:flex-row lg:items-end"
         >
           <div>
-            <p className="mb-5 text-sm font-bold uppercase tracking-[0.42em] text-[#ffcfab]/80">
-              Selected Works
-            </p>
+            <p className="mb-5 text-sm font-bold uppercase tracking-[0.42em] text-[#ffcfab]/80">Selected Works</p>
             <h2 className="max-w-4xl text-[clamp(2.8rem,6vw,5.8rem)] font-black leading-[0.94] tracking-normal">
               Featured {' '}
-              <span className="bg-gradient-to-r from-[#ff73b5] to-[#ffb268] bg-clip-text text-transparent">
-                Work
-              </span>{' '}
-             
+              <span className="bg-gradient-to-r from-[#ff73b5] to-[#ffb268] bg-clip-text text-transparent">Work</span>{' '}
             </h2>
           </div>
           <p className="max-w-md text-lg leading-8 text-[var(--color-muted)]">
@@ -133,35 +90,30 @@ function ProjectsSection() {
               key={project.title}
             >
               <div className="relative overflow-hidden rounded-[1.55rem] bg-[var(--color-surface)]">
-                <img
-                  className="aspect-[1.18/1] w-full object-cover transition duration-700 group-hover:scale-110 group-hover:blur-[1px]"
-                  src={project.image}
-                  alt={`${project.title} project preview`}
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-[#050816]/88 via-[#050816]/8 to-transparent opacity-45 transition duration-500 group-hover:opacity-75" />
-                <div className="absolute inset-x-4 bottom-4 translate-y-5 rounded-2xl border border-[color:var(--color-border)] bg-[var(--color-surface)] p-4 opacity-0 shadow-[0_22px_55px_rgba(0,0,0,0.4)] backdrop-blur-xl transition duration-500 group-hover:translate-y-0 group-hover:opacity-100">
-                  <p className="text-sm font-medium leading-6 text-[var(--color-muted)]">
-                    View case study, art direction, and final design system.
-                  </p>
-                </div>
+                <video
+                  autoPlay
+                  muted
+                  loop
+                  playsInline
+                  preload="metadata"
+                  className="aspect-[1.18/1] w-full object-cover rounded-[1.55rem]"
+                >
+                  <source src={project.video} type="video/mp4" />
+                </video>
               </div>
 
               <div className="px-2 pb-3 pt-6">
-                <h3 className="text-2xl font-black tracking-normal text-[var(--color-text)]">
-                  {project.title}
-                </h3>
-                <p className="mt-3 min-h-14 text-sm leading-6 text-[var(--color-muted)]">
-                  {project.description}
-                </p>
-                <div className="mt-5 flex flex-wrap gap-2">
-                  {project.tools.map((tool) => (
-                    <span
-                      className="rounded-full border border-[color:var(--color-border)] bg-[var(--color-panel)] px-3 py-1.5 text-xs font-semibold text-[var(--color-soft)]"
-                      key={tool}
-                    >
-                      {tool}
-                    </span>
-                  ))}
+                <h3 className="text-2xl font-black tracking-normal text-[var(--color-text)]">{project.title}</h3>
+
+                <div className="mt-5">
+                  <a
+                    href={project.driveUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center justify-center rounded-full bg-gradient-to-r from-[#ff73b5] to-[#ffb268] px-5 py-2.5 text-sm font-bold text-white shadow-[0_15px_45px_rgba(255,111,174,0.25)] transition duration-500 hover:shadow-[0_25px_65px_rgba(255,111,174,0.35)]"
+                  >
+                    View Project
+                  </a>
                 </div>
               </div>
             </motion.article>
