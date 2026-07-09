@@ -3,7 +3,7 @@
 
 type Skill = {
   name: string
-  logo: 'photoshop' | 'illustrator' | 'indesign' | 'figma' | 'after-effects' | 'premiere'
+  logo: 'photoshop' | 'capcut' | 'indesign' | 'figma' | 'after-effects' | 'premiere'
   level: number
   focus: string
 }
@@ -16,10 +16,10 @@ const skills: Skill[] = [
     focus: 'Retouching, campaigns, and visual compositing',
   },
   {
-    name: 'Adobe Illustrator',
-    logo: 'illustrator',
+    name: 'CapCut',
+    logo: 'capcut',
     level: 91,
-    focus: 'Logos, vector systems, and brand assets',
+    focus: 'professional video editing, transitions, and social media content',
   },
   {
     name: 'Adobe InDesign',
@@ -60,9 +60,9 @@ const adobeLogos = {
     fill: '#001e36',
     text: '#31a8ff',
   },
-  illustrator: {
-    label: 'Illustrator logo',
-    letters: 'Ai',
+  capcut: {
+    label: 'CapCut',
+    letters: 'CC',
     border: '#ff9a00',
     fill: '#330000',
     text: '#ff9a00',
