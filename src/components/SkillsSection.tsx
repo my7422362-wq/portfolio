@@ -1,6 +1,5 @@
 ﻿import { motion } from 'framer-motion'
 
-import capcutLogo from '../assets/skills/capcut.svg'
 
 
 type Skill = {
