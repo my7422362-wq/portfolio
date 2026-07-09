@@ -1,9 +1,11 @@
 ﻿import { motion } from 'framer-motion'
 
+import capcutLogo from '../assets/skills/capcut.svg'
+
 
 type Skill = {
   name: string
-  logo: 'photoshop' | 'capcut' | 'indesign' | 'figma' | 'after-effects' | 'premiere'
+  logo: 'photoshop' | 'illustrator' | 'capcut' | 'figma' | 'after-effects' | 'premiere'
   level: number
   focus: string
 }
@@ -16,16 +18,16 @@ const skills: Skill[] = [
     focus: 'Retouching, campaigns, and visual compositing',
   },
   {
-    name: 'CapCut',
-    logo: 'capcut',
+    name: 'Adobe Illustrator',
+    logo: 'illustrator',
     level: 91,
-    focus: 'professional video editing, transitions, and social media content',
+    focus: 'Logos, vector systems, and brand assets',
   },
   {
-    name: 'Adobe InDesign',
-    logo: 'indesign',
+    name: 'CapCut',
+    logo: 'capcut',
     level: 86,
-    focus: 'Editorial layouts, decks, and print systems',
+    focus: 'professional video editing, transitions, and social media content',
   },
   {
     name: 'Figma',
@@ -60,16 +62,16 @@ const adobeLogos = {
     fill: '#001e36',
     text: '#31a8ff',
   },
-  capcut: {
-    label: 'CapCut',
-    letters: 'CC',
+  illustrator: {
+    label: 'Illustrator logo',
+    letters: 'Ai',
     border: '#ff9a00',
     fill: '#330000',
     text: '#ff9a00',
   },
-  indesign: {
-    label: 'InDesign logo',
-    letters: 'Id',
+  capcut: {
+    label: 'CapCut',
+    letters: 'CC',
     border: '#ff3366',
     fill: '#2e001f',
     text: '#ff6aa4',
@@ -105,6 +107,17 @@ function AppLogo({ type }: { type: Skill['logo'] }) {
         <circle cx="28" cy="14" r="14" fill="#ff7262" />
         <circle cx="28" cy="28" r="14" fill="#1abcfe" />
       </svg>
+    )
+  }
+
+  if (type === 'capcut') {
+    return (
+      <img
+        src="/capcut.svg"
+        alt="CapCut logo"
+        className="size-11"
+        aria-label="CapCut logo"
+      />
     )
   }
 
